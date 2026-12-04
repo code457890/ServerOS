@@ -1,0 +1,13 @@
+#!/bin/sh
+echo "ServerOS Linux - Available Commands:"
+echo ""
+echo "  help        - Show this help"
+echo "  edit file   - Edit a file (vim with color)"
+echo "  fex         - File explorer (arrow keys)"
+echo "  server-info - System info and network (live)"
+echo "  sysinfo     - Detailed system info"
+echo "  ls, cd, pwd - File navigation"
+echo "  apt         - Package manager"
+echo "  curl, wget  - Download files"
+echo "  ping, ip    - Network tools"
+echo ""

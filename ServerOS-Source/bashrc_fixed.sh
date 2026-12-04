@@ -1,0 +1,3 @@
+export PS1='Server# '
+export TERM=linux
+export PATH=/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin

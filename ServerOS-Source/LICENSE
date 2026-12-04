@@ -1,0 +1,37 @@
+ServerOS Linux - Proprietary License
+
+Copyright (c) 2026 ServerOS Project. All rights reserved.
+
+This software and all associated files, including but not limited to:
+- ServerOS Linux operating system
+- Custom commands (edit, fex, server-info, server-install, help)
+- Bootloader configuration
+- Initramfs and rootfs
+- All scripts and configuration files
+
+are the proprietary property of the ServerOS Project.
+
+REDISTRIBUTION PROHIBITED:
+You may NOT redistribute, share, publish, sell, lease, rent, or otherwise
+transfer this software or any portion of it to any third party, whether
+for commercial or non-commercial purposes, without explicit written
+permission from the ServerOS Project.
+
+MODIFICATION:
+You may modify this software for personal use only. You may NOT distribute
+modified versions of this software.
+
+DERIVATIVE WORKS:
+Creating derivative works based on this software is prohibited without
+explicit written permission from the ServerOS Project.
+
+DISCLAIMER:
+This software is provided "AS IS" without warranty of any kind, express
+or implied, including but not limited to the warranties of merchantability,
+fitness for a particular purpose, and noninfringement. In no event shall
+the authors be liable for any claim, damages, or other liability.
+
+By using this software, you agree to these terms. Violation of this
+license may result in legal action.
+
+For licensing inquiries, contact the ServerOS Project.

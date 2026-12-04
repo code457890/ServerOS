@@ -1,0 +1,36 @@
+# ServerOS .gitignore
+
+# Binary files
+*.iso
+*.bin
+*.img
+*.qcow2
+*.vmdk
+*.vhdx
+
+# Build artifacts
+build/
+iso/
+vmlinuz/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
