@@ -82,13 +82,6 @@ ServerOS is **open source**, but the following terms apply:
 
 See [LICENSE](LICENSE) for full terms.
 
-## 🗺️ Roadmap
-
-- [x] v1.0 — Initial release with basic terminal
-- [x] v1.1 — Custom commands + splash screen
-- [x] v1.2 — Writable filesystem + network support
-- [ ] v1.3 — Optional GUI (Openbox + Xorg)
-- [ ] v2.0 — UEFI boot support
 
 ## 🤝 Attribution
 
